@@ -38,6 +38,24 @@ window.PORTFOLIO = {
   "code": "https://github.com/jebickson/your-repository"
 }, */ //i added this project as a placeholder for you to replace with your own project details. You can add more projects by copying and pasting this object and changing the values.
 {
+  "id": "jebicksonsamuelportfolio",
+  "title": "Jebickson Samuel Portfolio",
+  "category": "web-development",
+  "image": "assets/jebicksonsamuelportfolio.png",
+  "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Responsive Design",
+    "Vercel"
+  ],
+  "description": "A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
+  "detail": "Jebickson Samuel Portfolio is a personal website designed to present software development projects, technical expertise, career interests, and professional achievements. It provides visitors with an overview of the developer's work, project demonstrations, GitHub repositories, and professional background through a clean and responsive user interface.",
+  "live": "https://jebicksonai.vercel.app/",
+  "code": "https://github.com/jebickson/jebicksonsamuelportfolio"
+},
+{
   "id": "jebicksonai",
   "title": "jebicksonai",
   "category": "artificial-intelligence",
@@ -68,22 +86,6 @@ window.PORTFOLIO = {
       "live": "https://cloudnotes-ivory.vercel.app/",
       "code": "https://github.com/jebickson/CloudNotes-sam"
     },   
-    {
-      "id": "sportz",
-      "title": "Sportz WebSocket",
-      "category": "backend",
-      "image": "assets/sportz.png",
-      "tags": [
-        "Node.js",
-        "Express",
-        "PostgreSQL",
-        "WebSocket"
-      ],
-      "description": "Live sports commentary delivered through REST endpoints and real-time WebSocket subscriptions.",
-      "detail": "Sportz broadcasts match commentary and score updates to subscribed clients. The backend includes connection heartbeats, backpressure protection, rate limiting, and validation with Zod, backed by PostgreSQL and Drizzle.",
-      "live": "https://sportz-websocket-9l26.onrender.com/",
-      "code": "https://github.com/jebickson/Sportz-WebSocket"
-    },
     {
       "id": "signalist",
       "title": "Signalist",
