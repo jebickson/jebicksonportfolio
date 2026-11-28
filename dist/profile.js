@@ -38,6 +38,21 @@ window.PORTFOLIO = {
   "code": "https://github.com/jebickson/your-repository"
 }, */ //i added this project as a placeholder for you to replace with your own project details. You can add more projects by copying and pasting this object and changing the values.
 {
+  "id": "jebicksonai",
+  "title": "jebicksonai",
+  "category": "artificial-intelligence",
+  "image": "assets/localai.png",
+  "tags": [
+    "Python",
+    "Artificial Intelligence",
+    "Local LLM"
+  ],
+  "description": "An AI application designed to run language models locally without depending entirely on paid cloud AI APIs.",
+  "detail": "Local AI is an artificial intelligence project focused on exploring and running AI models locally. It demonstrates local AI development and the integration of language models into practical applications.",
+  "live": "https://jebicksonai.vercel.app/",
+  "code": "https://github.com/jebickson/jebicksonlocalai"
+},
+{
       "id": "cloudnotes",
       "title": "CloudNotes",
       "category": "cloud",
