@@ -41,7 +41,7 @@ window.PORTFOLIO = {
   "id": "jebicksonai",
   "title": "jebicksonai",
   "category": "artificial-intelligence",
-  "image": "assets/localai.png",
+  "image": "assets/jebicksonai.png",
   "tags": [
     "Python",
     "Artificial Intelligence",
