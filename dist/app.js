@@ -14,6 +14,21 @@
   $('#year').textContent = new Date().getFullYear();
   if ($('#stack-tags')) $('#stack-tags').innerHTML = profile.toolkit.map(tag => `<span>${escapeHTML(tag)}</span>`).join('');
 
+  const certificationContent = $('#certification .experience-entry');
+  if (certificationContent) certificationContent.outerHTML = `<div class="certificate-grid"><article class="certificate-card"><a href="assets/certificate.pdf" target="_blank" rel="noopener noreferrer"><span class="certificate-file">PDF</span><h3>Certificate</h3><p>View certificate document</p></a></article><article class="certificate-card"><a href="assets/certificate1.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/certificate1.jpeg" alt="Microsoft Azure Essentials Professional Certificate by Microsoft and LinkedIn" loading="lazy"><h3>Microsoft Azure Essentials</h3><p>Professional Certificate by Microsoft and LinkedIn</p></a></article><article class="certificate-card"><a href="assets/certificate2.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/certificate2.jpeg" alt="Practical GitHub Actions certificate from LinkedIn Learning" loading="lazy"><h3>Practical GitHub Actions</h3><p>LinkedIn Learning course certificate</p></a></article></div>`;
+  const pdfCertificate = document.querySelector('.certificate-card a[href="assets/certificate.pdf"]');
+  if (pdfCertificate) pdfCertificate.innerHTML = `<iframe src="assets/certificate.pdf" title="Certificate PDF" loading="lazy"></iframe><h3>Certificate</h3><p>Open certificate document</p>`;
+  if (pdfCertificate) {
+    pdfCertificate.setAttribute('aria-label', 'Udemy certificate: The Complete Full-Stack Web Development Bootcamp');
+    pdfCertificate.querySelector('h3').textContent = 'The Complete Full-Stack Web Development Bootcamp';
+    pdfCertificate.querySelector('p').textContent = 'Udemy Certificate of Completion';
+  }
+  const cvLink = document.querySelector('.topbar-cta');
+  if (cvLink) {
+    cvLink.href = 'assets/resume.pdf';
+    cvLink.setAttribute('aria-label', 'View Jebickson Samuel’s resume (PDF)');
+    cvLink.title = 'View resume (PDF)';
+  }
   let activeFilter = 'all';
   let expanded = false;
   const grid = $('#project-grid');
