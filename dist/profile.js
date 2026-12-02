@@ -6,11 +6,11 @@ window.PORTFOLIO = {
   "github": "https://github.com/jebickson",
   "linkedin": "",
   "toolkit": [
-    "React",
-    "Next.js",
+    "Python",
+    "REST APIs",
+    "Redis",
+    "Docker",
     "JavaScript",
-    "TypeScript",
-    "Tailwind CSS",
     "Node.js",
     "Express",
     "Python",
@@ -20,7 +20,7 @@ window.PORTFOLIO = {
     "AWS Lambda",
     "API Gateway",
     "DynamoDB",
-    "AWS SAM",
+    "AWS",
     "Inngest",
     "Git",
     "GitHub"
@@ -39,8 +39,8 @@ window.PORTFOLIO = {
 }, */ //i added this project as a placeholder for you to replace with your own project details. You can add more projects by copying and pasting this object and changing the values.
 {
   "id": "jebicksonsamuelportfolio",
-  "title": "Jebickson Samuel Portfolio",
-  "category": "web-development",
+  "title": "Portfolio",
+  "category": "app",
   "image": "assets/jebicksonsamuelportfolio.png",
   "tags": [
     "Next.js",
@@ -58,7 +58,7 @@ window.PORTFOLIO = {
 {
   "id": "jebicksonai",
   "title": "jebicksonai",
-  "category": "artificial-intelligence",
+  "category": "ai",
   "image": "assets/jebicksonai.png",
   "tags": [
     "Python",
@@ -101,6 +101,22 @@ window.PORTFOLIO = {
       "detail": "Signalist combines interactive market charts, company insights, and personal watchlists. Better Auth handles authentication, while Inngest coordinates background workflows for notifications and market digests.",
       "live": "https://signalist-stock-app-jebisam12-3803s-projects.vercel.app",
       "code": "https://github.com/jebickson/signalist_stock_app"
+    },
+       {
+      "id": "jebicksonsamuelportfolio",
+      "title": "portfolio",
+      "category": "app",
+      "image": "assets/jebicksonss.png",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "vercel",
+        "Inngest"
+      ],
+      "description": "A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
+      "detail": "Jebickson Samuel Portfolio is a personal website designed to present software development projects, technical expertise, career interests, and professional achievements. It provides visitors with an overview of the developer's work, project demonstrations, GitHub repositories, and professional background through a clean and responsive user interface.",
+      "live": "https://jebicksonport1.vercel.app/",
+      "code": "https://github.com/jebickson/jebicksontemplate1"
     }
     
   ]

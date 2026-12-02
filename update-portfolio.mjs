@@ -32,7 +32,7 @@ gallery=gallery.replace(/<section class="hero"[\s\S]*?<section id="projects"/,'<
 gallery=gallery.replace(/<section id="experience"[\s\S]*?<footer>/,'<footer>');
 gallery=gallery.replace(/href="#(about|experience|certification|contact|home)"/g,'href="index.html#$1"');
 gallery=gallery.replace('Projects<span>.</span>','Full Gallery<span>.</span>').replace(/<div class="full-gallery-link">[\s\S]*?<\/div>/g,'');
-gallery=gallery.replace('<div class="project-grid"','<a class="text-link back-home" href="index.html#projects">← Back to portfolio</a><div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="app" aria-pressed="false">Web apps</button><button class="filter" data-filter="backend" aria-pressed="false">Real-time</button><button class="filter" data-filter="cloud" aria-pressed="false">Cloud</button></div><div class="project-grid"');
+gallery=gallery.replace('<div class="project-grid"','<a class="text-link back-home" href="index.html#projects">← Back to portfolio</a><div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="app" aria-pressed="false">Web apps</button><button class="filter" data-filter="ai" aria-pressed="false">AI</button><button class="filter" data-filter="cloud" aria-pressed="false">Cloud</button></div><div class="project-grid"');
 fs.writeFileSync(dir+'gallery.html',gallery);
 let js=fs.readFileSync(dir+'app.js','utf8');
 js=js.replace("$('#stack-tags').innerHTML =", "if ($('#stack-tags')) $('#stack-tags').innerHTML =");
