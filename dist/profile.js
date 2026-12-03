@@ -117,6 +117,22 @@ window.PORTFOLIO = {
       "detail": "Jebickson Samuel Portfolio is a personal website designed to present software development projects, technical expertise, career interests, and professional achievements. It provides visitors with an overview of the developer's work, project demonstrations, GitHub repositories, and professional background through a clean and responsive user interface.",
       "live": "https://jebicksonport1.vercel.app/",
       "code": "https://github.com/jebickson/jebicksontemplate1"
+    },
+     {
+      "id": "jebicksonsamuelportfolio",
+      "title": "jebpixelportfolio",
+      "category": "app",
+      "image": "assets/jebiii.png",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "vercel",
+        "Inngest"
+      ],
+      "description": "personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
+      "detail": "Jebickson Samuel Portfolio is a personal website designed to present software development projects, technical expertise, career interests, and professional achievements. It provides visitors with an overview of the developer's work, project demonstrations, GitHub repositories, and professional background through a clean and responsive user interface.",
+      "live": "https://jebipixelportfolio.vercel.app/",
+      "code": "https://github.com/jebickson/jebipixel"
     }
     
   ]
