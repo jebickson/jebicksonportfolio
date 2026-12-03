@@ -38,24 +38,6 @@ window.PORTFOLIO = {
   "code": "https://github.com/jebickson/your-repository"
 }, */ //i added this project as a placeholder for you to replace with your own project details. You can add more projects by copying and pasting this object and changing the values.
 {
-  "id": "jebicksonsamuelportfolio",
-  "title": "Portfolio",
-  "category": "app",
-  "image": "assets/jebicksonsamuelportfolio.png",
-  "tags": [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "Tailwind CSS",
-    "Responsive Design",
-    "Vercel"
-  ],
-  "description": "A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
-  "detail": "Jebickson Samuel Portfolio is a personal website designed to present software development projects, technical expertise, career interests, and professional achievements. It provides visitors with an overview of the developer's work, project demonstrations, GitHub repositories, and professional background through a clean and responsive user interface.",
-  "live": "https://jebicksonai.vercel.app/",
-  "code": "https://github.com/jebickson/jebicksonsamuelportfolio"
-},
-{
   "id": "jebicksonai",
   "title": "jebicksonai",
   "category": "ai",
@@ -133,7 +115,43 @@ window.PORTFOLIO = {
       "detail": "Jebickson Samuel Portfolio is a personal website designed to present software development projects, technical expertise, career interests, and professional achievements. It provides visitors with an overview of the developer's work, project demonstrations, GitHub repositories, and professional background through a clean and responsive user interface.",
       "live": "https://jebipixelportfolio.vercel.app/",
       "code": "https://github.com/jebickson/jebipixel"
-    }
+    },
+    {
+  "id": "jebicksonsamuelportfolio",
+  "title": "Portfolio",
+  "category": "app",
+  "image": "assets/jebicksonsamuelportfolio.png",
+  "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Responsive Design",
+    "Vercel"
+  ],
+  "description": "A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
+  "detail": "Jebickson Samuel Portfolio is a personal website designed to present software development projects, technical expertise, career interests, and professional achievements. It provides visitors with an overview of the developer's work, project demonstrations, GitHub repositories, and professional background through a clean and responsive user interface.",
+  "live": "https://jebicksonai.vercel.app/",
+  "code": "https://github.com/jebickson/jebicksonsamuelportfolio"
+},
+{
+  "id": "jebicksonsamuelportfolio",
+  "title": "Portfolio",
+  "category": "app",
+  "image": "assets/jebis.png",
+  "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Responsive Design",
+    "Vercel"
+  ],
+  "description": "A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
+  "detail": "A modern, responsive personal portfolio website designed to showcase my work as a developer. This project serves as a central hub where visitors can explore my featured projects, review my technical skill set, and learn about my professional experience and background.",
+  "live": "https://jebiportfolio.vercel.app/",
+  "code": "https://github.com/jebickson/jebiportfolio"
+}
     
   ]
 };
