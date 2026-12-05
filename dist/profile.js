@@ -136,7 +136,7 @@ window.PORTFOLIO = {
 },
 {
   "id": "jebicksonsamuelportfolio",
-  "title": "Portfolio",
+  "title": "jebinotePortfolio",
   "category": "app",
   "image": "assets/jebis.png",
   "tags": [
@@ -151,6 +151,94 @@ window.PORTFOLIO = {
   "detail": "A modern, responsive personal portfolio website designed to showcase my work as a developer. This project serves as a central hub where visitors can explore my featured projects, review my technical skill set, and learn about my professional experience and background.",
   "live": "https://jebiportfolio.vercel.app/",
   "code": "https://github.com/jebickson/jebiportfolio"
+},
+{
+  "id": "jebicksonsamuelportfolio",
+  "title": "jebilabPortfolio",
+  "category": "app",
+  "image": "assets/jebiaii.png",
+  "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Responsive Design",
+    "Vercel"
+  ],
+  "description": "A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
+  "detail": "A modern, responsive personal portfolio website designed to showcase my work as a developer. This project serves as a central hub where visitors can explore my featured projects, review my technical skill set, and learn about my professional experience and background.",
+  "live": "https://jebidev.vercel.app/",
+  "code": "https://github.com/jebickson/jebidev"
+},{
+  "id": "jebicksonsamuelportfolio",
+  "title": "jebidevportfolio",
+  "category": "app",
+  "image": "assets/jebiaii.png",
+  "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Responsive Design",
+    "Vercel"
+  ],
+  "description": "A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
+  "detail": "A modern, responsive personal portfolio website designed to showcase my work as a developer. This project serves as a central hub where visitors can explore my featured projects, review my technical skill set, and learn about my professional experience and background.",
+  "live": "https://jebidev.vercel.app/",
+  "code": "https://github.com/jebickson/jebidev"
+},{
+  "id": "jebicksonsamuelportfolio",
+  "title": "jebistickerportfolio",
+  "category": "app",
+  "image": "assets/jebiclay.png",
+  "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Responsive Design",
+    "Vercel"
+  ],
+  "description": "A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
+  "detail": "A modern, responsive personal portfolio website designed to showcase my work as a developer. This project serves as a central hub where visitors can explore my featured projects, review my technical skill set, and learn about my professional experience and background.",
+  "live": "https://jebiportleyy.vercel.app/",
+  "code": "https://github.com/jebickson/jebiportleyy"
+},
+{
+  "id": "jebicksonsamuelportfolio",
+  "title": "jebistoryportfolio",
+  "category": "app",
+  "image": "assets/jebiaii.png",
+  "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Responsive Design",
+    "Vercel"
+  ],
+  "description": "A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
+  "detail": "A modern, responsive personal portfolio website designed to showcase my work as a developer. This project serves as a central hub where visitors can explore my featured projects, review my technical skill set, and learn about my professional experience and background.",
+  "live": "https://jebistory.vercel.app/",
+  "code": "https://github.com/jebickson/jebistory"
+},
+{
+  "id": "jebicksonsamuelportfolio",
+  "title": "jebizoomportfolio",
+  "category": "app",
+  "image": "assets/jebiaii.png",
+  "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Responsive Design",
+    "Vercel"
+  ],
+  "description": "A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
+  "detail": "A modern, responsive personal portfolio website designed to showcase my work as a developer. This project serves as a central hub where visitors can explore my featured projects, review my technical skill set, and learn about my professional experience and background.",
+  "live": "https://jebizoom.vercel.app/",
+  "code": "https://github.com/jebickson/jebizoom"
 }
     
   ]
