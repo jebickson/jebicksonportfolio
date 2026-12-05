@@ -208,7 +208,7 @@ window.PORTFOLIO = {
   "id": "jebicksonsamuelportfolio",
   "title": "jebistoryportfolio",
   "category": "app",
-  "image": "assets/jebiaii.png",
+  "image": "assets/jebistory.png",
   "tags": [
     "Next.js",
     "React",
@@ -226,7 +226,7 @@ window.PORTFOLIO = {
   "id": "jebicksonsamuelportfolio",
   "title": "jebizoomportfolio",
   "category": "app",
-  "image": "assets/jebiaii.png",
+  "image": "assets/jebizoom.png",
   "tags": [
     "Next.js",
     "React",
