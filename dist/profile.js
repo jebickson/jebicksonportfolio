@@ -118,7 +118,7 @@ window.PORTFOLIO = {
     },
     {
   "id": "jebicksonsamuelportfolio",
-  "title": "Portfolio",
+  "title": "jebinotePortfolio",
   "category": "app",
   "image": "assets/jebicksonsamuelportfolio.png",
   "tags": [
@@ -136,7 +136,7 @@ window.PORTFOLIO = {
 },
 {
   "id": "jebicksonsamuelportfolio",
-  "title": "jebinotePortfolio",
+  "title": "jebilabPortfolio",
   "category": "app",
   "image": "assets/jebis.png",
   "tags": [
@@ -153,23 +153,6 @@ window.PORTFOLIO = {
   "code": "https://github.com/jebickson/jebiportfolio"
 },
 {
-  "id": "jebicksonsamuelportfolio",
-  "title": "jebilabPortfolio",
-  "category": "app",
-  "image": "assets/jebiaii.png",
-  "tags": [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "Tailwind CSS",
-    "Responsive Design",
-    "Vercel"
-  ],
-  "description": "A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.",
-  "detail": "A modern, responsive personal portfolio website designed to showcase my work as a developer. This project serves as a central hub where visitors can explore my featured projects, review my technical skill set, and learn about my professional experience and background.",
-  "live": "https://jebidev.vercel.app/",
-  "code": "https://github.com/jebickson/jebidev"
-},{
   "id": "jebicksonsamuelportfolio",
   "title": "jebidevportfolio",
   "category": "app",
