@@ -52,36 +52,6 @@
   }));
   renderProjects();
 
-  const viewAllProjects = $('.full-gallery-link a');
-  if (viewAllProjects) {
-    viewAllProjects.addEventListener('click', event => {
-      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      history.replaceState({ ...history.state, projectGalleryScrollY: window.scrollY }, '');
-    });
-    window.addEventListener('pageshow', async event => {
-      const scrollY = history.state?.projectGalleryScrollY;
-      const navigationType = performance.getEntriesByType('navigation')[0]?.type;
-      if (typeof scrollY !== 'number' || (!event.persisted && navigationType !== 'back_forward')) return;
-      history.replaceState({ ...history.state, projectGalleryScrollY: null }, '');
-      await document.fonts.ready;
-      requestAnimationFrame(() => {
-        viewAllProjects.focus({ preventScroll: true });
-        window.scrollTo({ top: scrollY, behavior: 'instant' });
-      });
-    });
-  }
-
-  const backToProjects = $('.gallery-page .back-home');
-  backToProjects?.addEventListener('click', event => {
-    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    if (!document.referrer || history.length < 2 || window.navigation?.canGoBack === false) return;
-    const previous = new URL(document.referrer);
-    if (previous.origin === location.origin && ['/', '/index.html'].includes(previous.pathname)) {
-      event.preventDefault();
-      history.back();
-    }
-  });
-
   const dialog = $('#project-dialog');
   let lastProjectButton = null;
   grid.addEventListener('click', event => {
