@@ -25,6 +25,7 @@ window.PORTFOLIO = {
     "Git",
     "GitHub"
   ],
+  "featuredProjectIds": ["jebicksonai", "cloudnotes", "signalist"],
   "projects": [
    /* {
   "id": "my-new-project",
@@ -101,7 +102,7 @@ window.PORTFOLIO = {
       "code": "https://github.com/jebickson/jebicksontemplate1"
     },
      {
-      "id": "jebicksonsamuelportfolio",
+      "id": "jebpixelportfolio",
       "title": "jebpixelportfolio",
       "category": "app",
       "image": "assets/jebiii.png",
@@ -117,7 +118,7 @@ window.PORTFOLIO = {
       "code": "https://github.com/jebickson/jebipixel"
     },
     {
-  "id": "jebicksonsamuelportfolio",
+  "id": "jebinoteportfolio",
   "title": "jebinotePortfolio",
   "category": "app",
   "image": "assets/jebicksonsamuelportfolio.png",
@@ -135,7 +136,7 @@ window.PORTFOLIO = {
   "code": "https://github.com/jebickson/jebicksonsamuelportfolio"
 },
 {
-  "id": "jebicksonsamuelportfolio",
+  "id": "jebilabportfolio",
   "title": "jebilabPortfolio",
   "category": "app",
   "image": "assets/jebis.png",
@@ -153,7 +154,7 @@ window.PORTFOLIO = {
   "code": "https://github.com/jebickson/jebiportfolio"
 },
 {
-  "id": "jebicksonsamuelportfolio",
+  "id": "jebidevportfolio",
   "title": "jebidevportfolio",
   "category": "app",
   "image": "assets/jebiaii.png",
@@ -170,7 +171,7 @@ window.PORTFOLIO = {
   "live": "https://jebidev.vercel.app/",
   "code": "https://github.com/jebickson/jebidev"
 },{
-  "id": "jebicksonsamuelportfolio",
+  "id": "jebistickerportfolio",
   "title": "jebistickerportfolio",
   "category": "app",
   "image": "assets/jebiclay.png",
@@ -188,7 +189,7 @@ window.PORTFOLIO = {
   "code": "https://github.com/jebickson/jebiportleyy"
 },
 {
-  "id": "jebicksonsamuelportfolio",
+  "id": "jebistoryportfolio",
   "title": "jebistoryportfolio",
   "category": "app",
   "image": "assets/jebistory.png",
@@ -206,7 +207,7 @@ window.PORTFOLIO = {
   "code": "https://github.com/jebickson/jebistory"
 },
 {
-  "id": "jebicksonsamuelportfolio",
+  "id": "jebizoomportfolio",
   "title": "jebizoomportfolio",
   "category": "app",
   "image": "assets/jebizoom.png",

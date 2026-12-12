@@ -28,3 +28,5 @@ body{line-height:1.5}.sidebar{width:60px;inset:0 auto 0 0;height:100dvh;padding:
 @media(max-width:760px){.certificate-grid{grid-template-columns:1fr}}
 .certificate-card iframe{display:block;width:100%;aspect-ratio:1.45;border:0;background:#232323}
 .certificate-card img,.certificate-card iframe{height:230px;aspect-ratio:auto}
+
+.gallery-page .project-title-row h3{overflow-wrap:anywhere}

@@ -30,27 +30,57 @@
     cvLink.title = 'View resume (PDF)';
   }
   let activeFilter = 'all';
-  let expanded = false;
   const grid = $('#project-grid');
-  const galleryToggle = $('#gallery-toggle');
+  const projects = grid.hasAttribute('data-featured-projects')
+    ? profile.featuredProjectIds.map(id => profile.projects.find(project => project.id === id)).filter(Boolean)
+    : profile.projects;
   function renderProjects() {
-    const matching = profile.projects.filter(project => activeFilter === 'all' || project.category === activeFilter);
-    const visible = matching;
+    const visible = activeFilter === 'all' ? projects : projects.filter(project => project.category === activeFilter);
     grid.innerHTML = visible.map(project => `<article class="project-card">
       <button class="project-image-button" data-project="${escapeHTML(project.id)}" aria-label="View ${escapeHTML(project.title)} project details"><img src="${escapeHTML(project.image)}" alt="${escapeHTML(project.title)} project illustration" width="960" height="533" loading="lazy"><span class="project-open" aria-hidden="true"><svg><use href="#arrow"/></svg></span></button>
       <div class="project-title-row"><h3>${escapeHTML(project.title)}</h3><span class="heading-line"></span><a class="icon-link" href="${safeURL(project.code)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(project.title)} source code"><svg><use href="#github"/></svg></a><a class="icon-link" href="${safeURL(project.live)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(project.title)} live website"><svg><use href="#arrow"/></svg></a></div>
       <p class="project-tech">${project.tags.map(escapeHTML).join(' · ')}</p><p class="project-description">${escapeHTML(project.description)}</p>
       <button class="text-link" data-project="${escapeHTML(project.id)}" aria-label="Details for ${escapeHTML(project.title)}">Explore project <svg><use href="#arrow"/></svg></button>
     </article>`).join('');
-    $('#project-count').textContent = `${visible.length} of ${matching.length} projects`;
-
+    $('#project-count').textContent = `${visible.length} of ${projects.length} projects`;
   }
   $$('.filter').forEach(button => button.addEventListener('click', () => {
-    activeFilter = button.dataset.filter; expanded = false;
+    if (activeFilter === button.dataset.filter) return;
+    activeFilter = button.dataset.filter;
     $$('.filter').forEach(filter => {const selected = filter === button; filter.classList.toggle('active', selected); filter.setAttribute('aria-pressed', String(selected));});
     renderProjects();
   }));
   renderProjects();
+
+  const viewAllProjects = $('.full-gallery-link a');
+  if (viewAllProjects) {
+    viewAllProjects.addEventListener('click', event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      history.replaceState({ ...history.state, projectGalleryScrollY: window.scrollY }, '');
+    });
+    window.addEventListener('pageshow', async event => {
+      const scrollY = history.state?.projectGalleryScrollY;
+      const navigationType = performance.getEntriesByType('navigation')[0]?.type;
+      if (typeof scrollY !== 'number' || (!event.persisted && navigationType !== 'back_forward')) return;
+      history.replaceState({ ...history.state, projectGalleryScrollY: null }, '');
+      await document.fonts.ready;
+      requestAnimationFrame(() => {
+        viewAllProjects.focus({ preventScroll: true });
+        window.scrollTo({ top: scrollY, behavior: 'instant' });
+      });
+    });
+  }
+
+  const backToProjects = $('.gallery-page .back-home');
+  backToProjects?.addEventListener('click', event => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (!document.referrer || history.length < 2 || window.navigation?.canGoBack === false) return;
+    const previous = new URL(document.referrer);
+    if (previous.origin === location.origin && ['/', '/index.html'].includes(previous.pathname)) {
+      event.preventDefault();
+      history.back();
+    }
+  });
 
   const dialog = $('#project-dialog');
   let lastProjectButton = null;
